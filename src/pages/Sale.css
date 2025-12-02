@@ -1,0 +1,81 @@
+.sale-page {
+  padding: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.sale-page h1 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.sale-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.sale-card {
+  background: #fff;
+  border: 1px solid #e4e4e4;
+  border-radius: 14px;
+  padding: 15px;
+  width: calc(33.333% - 20px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.sale-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.sale-card h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.sale-prices {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.new-price {
+  font-weight: bold;
+  color: #e60023;
+}
+
+.sale-card button {
+  padding: 5px 10px;
+   /* background: #000; */
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+} 
+
+.sale-card button:hover {
+  background: #bdb6b6;
+}
+
+@media (max-width: 900px) {
+  .sale-card {
+    width: calc(50% - 20px);
+  }
+}
+
+@media (max-width: 600px) {
+  .sale-card {
+    width: 100%;
+  }
+}
+                          

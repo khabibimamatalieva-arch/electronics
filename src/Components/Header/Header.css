@@ -1,0 +1,128 @@
+/* ---- GLOBAL HEADER STYLE ---- */
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 25px;
+  background: #ffffff;
+  border-bottom: 1px solid #e6e6e6;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* ---- NAVIGATION ---- */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #444;
+  font-size: 16px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.25s ease;
+  padding: 4px 0;
+}
+
+/* Hover эффект – текст көгөрөт */
+.nav a:hover {
+  color: #0b76ef;
+}
+
+/* Актив NavLink — астыңкы линия менен */
+.nav .active {
+  color: #0b76ef;
+  font-weight: 600;
+}
+
+/* Актив underline */
+.nav .active::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: #0b76ef;
+  animation: slideIn 0.25s ease;
+}
+
+@keyframes slideIn {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+/* ---- BUTTON (Кирүү) ---- */
+.btn.ghost {
+  padding: 9px 20px;
+  border: 1px solid #0b76ef;
+  background: transparent;
+  border-radius: 8px;
+  color: #0b76ef;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.25s ease;
+}
+
+.btn.ghost:hover {
+  background: #0b76ef;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(11, 118, 239, 0.3);
+}
+
+/* ---- CART & FAVORITES ICON SECTION ---- */
+.icon-btn {
+  padding: 8px;
+  border-radius: 8px;
+  transition: 0.25s ease;
+}
+
+.icon-btn:hover {
+  background: #f3f7ff;
+}
+
+/* ---- MOBILE ADAPTATION ---- */
+@media (max-width: 850px) {
+  .nav {
+    gap: 16px;
+  }
+
+  .nav a {
+    font-size: 14px;
+  }
+
+  .btn.ghost {
+    padding: 7px 16px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 620px) {
+  .header-wrapper {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 430px) {
+  .nav {
+    gap: 8px;
+  }
+}

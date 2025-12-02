@@ -1,0 +1,83 @@
+.cart-page {
+  padding: 20px;
+}
+
+.cart-page h1 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cart-card {
+  display: flex;
+  background: #fff;
+  padding: 12px;
+  border-radius: 14px;
+  gap: 12px;
+  align-items: center;
+  box-shadow: 0 0 8px rgba(0,0,0,0.08);
+  position: relative;
+}
+
+.cart-card img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+.name {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.price {
+  margin-top: 6px;
+  font-size: 15px;
+}
+
+.qty-box {
+  margin-top: 10px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.qty-box button {
+  background: #eee;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  font-size: 18px;
+}
+
+.delete-btn {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  background: none;
+  border: none;
+  font-size: 20px;
+}
+
+.total {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.order-btn {
+  margin-top: 10px;
+  width: 100%;
+  background: #3b7fff;
+  border: none;
+  color: #fff;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+}

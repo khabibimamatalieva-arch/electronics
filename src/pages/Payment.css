@@ -1,0 +1,53 @@
+.payment-page {
+  padding: 20px;
+}
+
+.payment-page h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.payment-card {
+  background: white;
+  border: 1px solid #e4e4e4;
+  border-radius: 14px;
+  padding: 20px;
+  max-width: 500px;
+}
+
+.payment-card h3 {
+  margin-bottom: 12px;
+}
+
+.payment-types {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+}
+
+.card-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: #fafafa;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row input {
+  flex: 1;
+}

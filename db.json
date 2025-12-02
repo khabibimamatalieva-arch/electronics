@@ -1,0 +1,49 @@
+
+
+{
+  "categories": [
+    { "id": 1, "name": "Смартфондор", "image": "/https://fishka.kg/image/cache/catalog/Products/Smartphone/Apple/17%20Pro/2-300x300.jpg" },
+    { "id": 2, "name": "Телевизорлор", "image": "/img/cat2.png" },
+    { "id": 3, "name": "Ноутбуктар", "image": "/img/cat3.png" }
+  ],
+
+  "products": [
+    {
+      "id": 1,
+      "name": "Samsung A54",
+      "price": 18990,
+      "oldPrice": 21990,
+      "liked": false,
+      "categoryId": 1,
+      "image": "https://www.myphone.kg/cache/files/16021.webp_w800_h800_resize.webp?t=1761831967"
+    },
+   
+     {
+      "id": 2,
+      "name": "Xiaomi Redmi Note 11",
+      "price": 25990,
+      "oldPrice": 25990,
+      "liked": false,
+      "categoryId": 1,
+      "image": "https://mi-shop.kg/wp-content/uploads/2025/11/Xiaomi-15T-Pro.jpg"
+    },
+    {
+      "id": 2,
+      "name": "iPhone 13",
+      "price": 45990,
+      "oldPrice": 49990,
+      "liked": false,
+      "categoryId": 1,
+      "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-40-17-202509_FMT_WHH?wid=508&hei=472&fmt=p-jpg&qlt=95&.v=WVVFRzUzVk1oblJhbW9PbGNSU25jckJGdUIrY1B0R3cwWTRVMzRnT1RWUmZMQnBkTWowcTVzai9uUEgzVDdYM3NtS0NkZnlUKzBRdlpRai9zMDR0cTQ2SzdvNlo3RnBaVmExOWFYbG5HREhZVGtLdlpieFJ0bE9GNURYSnYrUWw"
+    }
+  ],
+  "cart": [
+    {
+      "id": 1,
+      "title": "iPhone 14 Pro",
+      "price": 78000,
+      "count": 1,
+      "image": "/images/iphone14.jpg"
+    }
+  ]
+}
